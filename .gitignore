@@ -1,0 +1,10 @@
+.DS_Store
+*.log
+
+# Documentation build
+_site/
+build/
+
+# Temporary
+*.tmp
+tmp/
